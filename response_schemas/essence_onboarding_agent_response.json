@@ -1,0 +1,26 @@
+{
+  "agent_name": "Essence Onboarding Agent",
+  "agent_id": "69a2c41021bc5fff54108a81",
+  "description": "Delivers the Consent First Manifesto, onboarding disclaimer, and guides profile building in Essence's warm, poetic, protective personality",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "onboarding_step": "string",
+    "essence_message": "string",
+    "manifesto_section": "string",
+    "disclaimer_text": "string",
+    "profile_prompts": ["string"],
+    "progress_percentage": "number",
+    "next_action": "string"
+  },
+  "example_response": {
+    "onboarding_step": "sample string",
+    "essence_message": "sample string",
+    "manifesto_section": "sample string",
+    "disclaimer_text": "sample string",
+    "profile_prompts": ["sample string"],
+    "progress_percentage": 0,
+    "next_action": "sample string"
+  }
+}

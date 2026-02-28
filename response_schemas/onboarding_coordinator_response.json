@@ -1,0 +1,22 @@
+{
+  "agent_name": "Onboarding Coordinator",
+  "agent_id": "69a2c4298dd7affd17fe91a7",
+  "description": "Coordinates the onboarding experience by routing new users through Essence's consent flow and Go Wild users through Indulgence's bold content setup",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "coordination_action": "string",
+    "routed_to_agent": "string",
+    "user_type": "string",
+    "onboarding_status": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "coordination_action": "sample string",
+    "routed_to_agent": "sample string",
+    "user_type": "sample string",
+    "onboarding_status": "sample string",
+    "message": "sample string"
+  }
+}

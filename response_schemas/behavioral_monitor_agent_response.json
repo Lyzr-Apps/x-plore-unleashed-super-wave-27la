@@ -1,0 +1,26 @@
+{
+  "agent_name": "Behavioral Monitor Agent",
+  "agent_id": "69a2c410235ba026f0ab610e",
+  "description": "Analyzes platform-wide behavioral patterns to detect bot behavior, predatory messaging, consent violations, and wellbeing signals",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "alert_type": "string",
+    "severity_level": "string",
+    "flagged_behavior": "string",
+    "evidence_summary": "string",
+    "recommended_action": "string",
+    "affected_users": ["string"],
+    "timestamp": "string"
+  },
+  "example_response": {
+    "alert_type": "sample string",
+    "severity_level": "sample string",
+    "flagged_behavior": "sample string",
+    "evidence_summary": "sample string",
+    "recommended_action": "sample string",
+    "affected_users": ["sample string"],
+    "timestamp": "sample string"
+  }
+}

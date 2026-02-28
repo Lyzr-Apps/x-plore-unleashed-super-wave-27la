@@ -1,0 +1,24 @@
+{
+  "agent_name": "Silver Tongue Agent",
+  "agent_id": "69a2c452e11595840592faea",
+  "description": "Generates 3 contextually aware, warm, human-feeling response suggestions per day within Whispers messaging, delivered in Indulgence's personality voice",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "suggestion_1": "string",
+    "suggestion_2": "string",
+    "suggestion_3": "string",
+    "tone": "string",
+    "context_analysis": "string",
+    "remaining_uses_today": "number"
+  },
+  "example_response": {
+    "suggestion_1": "sample string",
+    "suggestion_2": "sample string",
+    "suggestion_3": "sample string",
+    "tone": "sample string",
+    "context_analysis": "sample string",
+    "remaining_uses_today": 0
+  }
+}

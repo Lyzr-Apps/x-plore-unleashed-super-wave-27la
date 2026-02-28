@@ -1,0 +1,28 @@
+{
+  "agent_name": "Deja Vu Agent",
+  "agent_id": "69a2c452bcf93f8a17ed64a3",
+  "description": "Monitors user engagement patterns for sustained activity drops, identifies highest-interest past conversations, and delivers re-engagement prompts in Essence's voice with 2 free Touch Rituals",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "reengagement_prompt": "string",
+    "past_connection_name": "string",
+    "connection_highlights": [
+      "string"
+    ],
+    "essence_message": "string",
+    "free_touch_rituals": "number",
+    "engagement_drop_severity": "string"
+  },
+  "example_response": {
+    "reengagement_prompt": "sample string",
+    "past_connection_name": "sample string",
+    "connection_highlights": [
+      "sample string"
+    ],
+    "essence_message": "sample string",
+    "free_touch_rituals": 0,
+    "engagement_drop_severity": "sample string"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent_name": "Moderation Coordinator",
+  "agent_id": "69a2c42af4fdb137b54567db",
+  "description": "Orchestrates proactive behavioral monitoring and reactive report handling, routes flagged accounts for evaluation before action",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "moderation_action": "string",
+    "routed_to_agent": "string",
+    "trigger_type": "string",
+    "moderation_status": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "moderation_action": "sample string",
+    "routed_to_agent": "sample string",
+    "trigger_type": "sample string",
+    "moderation_status": "sample string",
+    "summary": "sample string"
+  }
+}

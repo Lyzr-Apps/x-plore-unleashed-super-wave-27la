@@ -1,0 +1,26 @@
+{
+  "agent_name": "Indulgence Setup Agent",
+  "agent_id": "69a2c410066df7573dd97659",
+  "description": "Guides Go Wild onboarding, Dirty Secrets Locker setup, Dark Desires configuration, and bold profile building in Indulgence's smooth, confident personality",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "setup_step": "string",
+    "indulgence_message": "string",
+    "locker_setup_guide": "string",
+    "desires_config_prompt": "string",
+    "bold_profile_tips": ["string"],
+    "progress_percentage": "number",
+    "next_action": "string"
+  },
+  "example_response": {
+    "setup_step": "sample string",
+    "indulgence_message": "sample string",
+    "locker_setup_guide": "sample string",
+    "desires_config_prompt": "sample string",
+    "bold_profile_tips": ["sample string"],
+    "progress_percentage": 0,
+    "next_action": "sample string"
+  }
+}

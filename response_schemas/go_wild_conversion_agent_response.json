@@ -1,0 +1,28 @@
+{
+  "agent_name": "Go Wild Conversion Agent",
+  "agent_id": "69a2c453e02cb30386203650",
+  "description": "Delivers honest, pressure-free Go Wild subscription prompts in Indulgence's voice when non-subscribers encounter Dirty Secrets Locker or Dark Desires paywalls",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "conversion_prompt": "string",
+    "indulgence_message": "string",
+    "subscription_benefits": [
+      "string"
+    ],
+    "pricing_info": "string",
+    "founders_badge_available": "boolean",
+    "pressure_free_decline": "string"
+  },
+  "example_response": {
+    "conversion_prompt": "sample string",
+    "indulgence_message": "sample string",
+    "subscription_benefits": [
+      "sample string"
+    ],
+    "pricing_info": "sample string",
+    "founders_badge_available": false,
+    "pressure_free_decline": "sample string"
+  }
+}

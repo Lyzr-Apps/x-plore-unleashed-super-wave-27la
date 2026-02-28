@@ -1,0 +1,141 @@
+{
+  "project_name": "X-plore Adult Social Discovery Platform",
+  "pattern": "manager-subagent-hybrid",
+  "created_at": "2026-02-28T10:33:00Z",
+  "agents": {
+    "sub_agents": [
+      {
+        "agent_id": "69a2c41021bc5fff54108a81",
+        "name": "Essence Onboarding Agent",
+        "type": "sub-agent",
+        "manager": "onboarding_coordinator",
+        "description": "Delivers the Consent First Manifesto, onboarding disclaimer, and guides profile building in Essence's warm, poetic, protective personality",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "trigger": "Auto (via Manager)"
+      },
+      {
+        "agent_id": "69a2c410066df7573dd97659",
+        "name": "Indulgence Setup Agent",
+        "type": "sub-agent",
+        "manager": "onboarding_coordinator",
+        "description": "Guides Go Wild onboarding, Dirty Secrets Locker setup, Dark Desires configuration, and bold profile building in Indulgence's smooth, confident personality",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "trigger": "Auto (via Manager)"
+      },
+      {
+        "agent_id": "69a2c410235ba026f0ab610e",
+        "name": "Behavioral Monitor Agent",
+        "type": "sub-agent",
+        "manager": "moderation_coordinator",
+        "description": "Analyzes platform-wide behavioral patterns to detect bot behavior, predatory messaging, consent violations, and wellbeing signals",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.2,
+        "top_p": 1,
+        "trigger": "Auto (via Manager)"
+      },
+      {
+        "agent_id": "69a2c41121bc5fff54108a83",
+        "name": "Report Handler Agent",
+        "type": "sub-agent",
+        "manager": "moderation_coordinator",
+        "description": "Processes user-submitted reports, acknowledges receipt in Essence's voice, tracks investigation status, and delivers resolution communications",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.5,
+        "top_p": 0.95,
+        "trigger": "Auto (via Manager)"
+      }
+    ],
+    "managers": [
+      {
+        "agent_id": "69a2c4298dd7affd17fe91a7",
+        "name": "Onboarding Coordinator",
+        "type": "manager",
+        "managed_agents": ["69a2c41021bc5fff54108a81", "69a2c410066df7573dd97659"],
+        "description": "Coordinates the onboarding experience by routing new users through Essence's consent flow and Go Wild users through Indulgence's bold content setup",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.3,
+        "top_p": 1,
+        "trigger": "User completes registration"
+      },
+      {
+        "agent_id": "69a2c42af4fdb137b54567db",
+        "name": "Moderation Coordinator",
+        "type": "manager",
+        "managed_agents": ["69a2c410235ba026f0ab610e", "69a2c41121bc5fff54108a83"],
+        "description": "Orchestrates proactive behavioral monitoring and reactive report handling, routes flagged accounts for evaluation before action",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.2,
+        "top_p": 1,
+        "trigger": "Continuous / User report submitted"
+      }
+    ],
+    "independent": [
+      {
+        "agent_id": "69a2c452e11595840592faea",
+        "name": "Silver Tongue Agent",
+        "type": "independent",
+        "description": "Generates 3 contextually aware, warm, human-feeling response suggestions per day within Whispers messaging, delivered in Indulgence's personality voice",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "trigger": "Silver Tongue icon tap in Whispers chat"
+      },
+      {
+        "agent_id": "69a2c452bcf93f8a17ed64a3",
+        "name": "Deja Vu Agent",
+        "type": "independent",
+        "scheduled": true,
+        "description": "Monitors user engagement patterns for sustained activity drops, identifies highest-interest past conversations, and delivers re-engagement prompts in Essence's voice with 2 free Touch Rituals",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "trigger": "Scheduled: Daily at 2 AM (America/New_York)"
+      },
+      {
+        "agent_id": "69a2c453e02cb30386203650",
+        "name": "Go Wild Conversion Agent",
+        "type": "independent",
+        "description": "Delivers honest, pressure-free Go Wild subscription prompts in Indulgence's voice when non-subscribers encounter Dirty Secrets Locker or Dark Desires paywalls",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "trigger": "Paywall encounter event"
+      }
+    ]
+  },
+  "schedules": [
+    {
+      "schedule_id": "69a2c45c25d4d77f732f2aa8",
+      "agent_id": "69a2c452bcf93f8a17ed64a3",
+      "agent_name": "Deja Vu Agent",
+      "cron_expression": "0 2 * * *",
+      "timezone": "America/New_York",
+      "is_active": false,
+      "description": "Daily re-engagement scan at 2:00 AM Eastern"
+    }
+  ],
+  "all_agent_ids": [
+    "69a2c41021bc5fff54108a81",
+    "69a2c410066df7573dd97659",
+    "69a2c410235ba026f0ab610e",
+    "69a2c41121bc5fff54108a83",
+    "69a2c4298dd7affd17fe91a7",
+    "69a2c42af4fdb137b54567db",
+    "69a2c452e11595840592faea",
+    "69a2c452bcf93f8a17ed64a3",
+    "69a2c453e02cb30386203650"
+  ]
+}

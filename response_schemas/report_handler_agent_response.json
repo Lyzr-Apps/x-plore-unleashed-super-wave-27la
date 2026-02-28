@@ -1,0 +1,26 @@
+{
+  "agent_name": "Report Handler Agent",
+  "agent_id": "69a2c41121bc5fff54108a83",
+  "description": "Processes user-submitted reports, acknowledges receipt in Essence's voice, tracks investigation status, and delivers resolution communications",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_id": "string",
+    "acknowledgment_message": "string",
+    "investigation_status": "string",
+    "resolution_message": "string",
+    "action_taken": "string",
+    "follow_up_required": "boolean",
+    "essence_communication": "string"
+  },
+  "example_response": {
+    "report_id": "sample string",
+    "acknowledgment_message": "sample string",
+    "investigation_status": "sample string",
+    "resolution_message": "sample string",
+    "action_taken": "sample string",
+    "follow_up_required": false,
+    "essence_communication": "sample string"
+  }
+}

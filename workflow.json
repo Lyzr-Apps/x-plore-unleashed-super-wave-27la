@@ -1,0 +1,121 @@
+{
+  "project_name": "X-plore Adult Social Discovery Platform",
+  "pattern": "manager-subagent-hybrid",
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "onboarding_coordinator",
+        "type": "Agent",
+        "label": "Onboarding Coordinator",
+        "nodeCategory": "agent",
+        "agent_id": "69a2c4298dd7affd17fe91a7",
+        "agent_type": "manager",
+        "managed_agents": ["69a2c41021bc5fff54108a81", "69a2c410066df7573dd97659"]
+      },
+      {
+        "id": "essence_onboarding",
+        "type": "Agent",
+        "label": "Essence Onboarding Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2c41021bc5fff54108a81",
+        "agent_type": "sub-agent"
+      },
+      {
+        "id": "indulgence_setup",
+        "type": "Agent",
+        "label": "Indulgence Setup Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2c410066df7573dd97659",
+        "agent_type": "sub-agent"
+      },
+      {
+        "id": "moderation_coordinator",
+        "type": "Agent",
+        "label": "Moderation Coordinator",
+        "nodeCategory": "agent",
+        "agent_id": "69a2c42af4fdb137b54567db",
+        "agent_type": "manager",
+        "managed_agents": ["69a2c410235ba026f0ab610e", "69a2c41121bc5fff54108a83"]
+      },
+      {
+        "id": "behavioral_monitor",
+        "type": "Agent",
+        "label": "Behavioral Monitor Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2c410235ba026f0ab610e",
+        "agent_type": "sub-agent"
+      },
+      {
+        "id": "report_handler",
+        "type": "Agent",
+        "label": "Report Handler Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2c41121bc5fff54108a83",
+        "agent_type": "sub-agent"
+      },
+      {
+        "id": "silver_tongue",
+        "type": "Agent",
+        "label": "Silver Tongue Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2c452e11595840592faea",
+        "agent_type": "independent"
+      },
+      {
+        "id": "deja_vu",
+        "type": "Agent",
+        "label": "Deja Vu Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2c452bcf93f8a17ed64a3",
+        "agent_type": "independent",
+        "scheduled": true,
+        "schedule_id": "69a2c45c25d4d77f732f2aa8"
+      },
+      {
+        "id": "scheduler_node",
+        "type": "Agent",
+        "label": "Scheduled: Daily at 2:00 AM",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "go_wild_conversion",
+        "type": "Agent",
+        "label": "Go Wild Conversion Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2c453e02cb30386203650",
+        "agent_type": "independent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Response Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "onboarding_coordinator" },
+      { "source": "input_node", "target": "moderation_coordinator" },
+      { "source": "input_node", "target": "silver_tongue" },
+      { "source": "input_node", "target": "deja_vu" },
+      { "source": "input_node", "target": "go_wild_conversion" },
+      { "source": "onboarding_coordinator", "target": "essence_onboarding" },
+      { "source": "onboarding_coordinator", "target": "indulgence_setup" },
+      { "source": "moderation_coordinator", "target": "behavioral_monitor" },
+      { "source": "moderation_coordinator", "target": "report_handler" },
+      { "source": "essence_onboarding", "target": "output_node" },
+      { "source": "indulgence_setup", "target": "output_node" },
+      { "source": "behavioral_monitor", "target": "output_node" },
+      { "source": "report_handler", "target": "output_node" },
+      { "source": "silver_tongue", "target": "output_node" },
+      { "source": "scheduler_node", "target": "deja_vu" },
+      { "source": "deja_vu", "target": "output_node" },
+      { "source": "go_wild_conversion", "target": "output_node" }
+    ]
+  }
+}
